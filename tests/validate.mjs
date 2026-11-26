@@ -59,6 +59,8 @@ for (const key of [
   "show_on_subcategories",
   "show_stage_badge",
   "hide_legacy_category_banner",
+  "header_brand_logo_enabled",
+  "polish_categories_page",
   "brand_hub_matrix_json",
 ]) {
   check(`settings.yml defines ${key}`, Object.hasOwn(settings, key));
@@ -141,7 +143,11 @@ for (const rawLine of scssLines) {
   }
 }
 const unscoped = topSelectors.filter(
-  (s) => !s.startsWith(".cf-brand-hub") && !s.startsWith("body.cf-brand-hub-active")
+  (s) =>
+    !s.startsWith(".cf-brand-hub") &&
+    !s.startsWith(".cf-header-brand") &&
+    !s.startsWith("body.cf-brand-hub-active") &&
+    !s.startsWith("body.cf-categories-polished")
 );
 check(
   "common.scss has zero unscoped global selectors",
@@ -153,11 +159,15 @@ check("common.scss brace nesting balanced", depth === 0, `final depth=${depth}`)
 // 5. .gjs components & initializer checks
 const initGjs = readRel("javascripts/discourse/api-initializers/cyberforums-brand-hub.gjs");
 const compGjs = readRel("javascripts/discourse/components/brand-hub-header.gjs");
+const homeLogoGjs = readRel("javascripts/discourse/components/brand-home-logo.gjs");
 
 check("initializer within 180-line thin-shell budget", initGjs.split("\n").length <= 180);
 check("initializer calls apiInitializer & api.renderInOutlet", initGjs.includes("apiInitializer") && initGjs.includes("api.renderInOutlet"));
+check("initializer mounts BrandHomeLogo into home-logo", initGjs.includes('"home-logo"') && initGjs.includes("BrandHomeLogo"));
 check("brand-hub-header.gjs within 500-line budget", compGjs.split("\n").length <= 500);
-check("brand-hub-header.gjs has zero inline <style> tags", !/<style\b/i.test(compGjs));
+check("brand-home-logo.gjs within 500-line budget", homeLogoGjs.split("\n").length <= 500);
+check("brand-home-logo.gjs yields default logo when inactive", homeLogoGjs.includes("{{yield}}"));
+check("brand-hub-header.gjs has zero inline <style> tags", !/<style\b/i.test(compGjs) && !/<style\b/i.test(homeLogoGjs));
 check("brand-hub-header.gjs validates URLs & HEX accent color", compGjs.includes("isSafeUrl") && compGjs.includes("HEX_COLOR_RE"));
 check("brand-hub-header.gjs skips read_restricted categories", compGjs.includes("read_restricted"));
 check("brand-hub-header.gjs uses glimmer <template>", compGjs.includes("<template>") && compGjs.includes("</template>"));

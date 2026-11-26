@@ -7,9 +7,12 @@ zh_CN:
       show_on_subcategories: "在子板块中继承显示父产品的品牌顶栏"
       show_stage_badge: "对测试中与孵化中板块显示阶段状态标签"
       hide_legacy_category_banner: "在已配置的产品板块隐藏旧版 Category Banners，避免双顶栏冲突"
+      header_brand_logo_enabled: "在产品板块与话题内左上角页眉直接显示品牌 Logo"
+      polish_categories_page: "统一优化 /categories 首页产品矩阵卡片样式"
       brand_hub_matrix_json: "由 configs/cyberforums-product-matrix.yml 自动生成的板块品牌矩阵 JSON"
   brand_hub:
     nav_aria_label: "产品快捷入口"
+    header_home_title: "返回赛博论坛首页"
     stage:
       beta: "测试中"
       incubating: "孵化中"

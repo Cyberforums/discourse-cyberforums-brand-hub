@@ -7,9 +7,12 @@ en:
       show_on_subcategories: "Inherit and display parent product brand header on subcategories"
       show_stage_badge: "Display a restrained status pill for beta and incubating categories"
       hide_legacy_category_banner: "Hide legacy Category Banners on matched brand categories to avoid stacked banners"
+      header_brand_logo_enabled: "Display the product brand logo directly in the top-left site header on product categories and topics"
+      polish_categories_page: "Apply restrained industrial card styling to /categories product matrix boxes"
       brand_hub_matrix_json: "Declarative JSON generated from configs/cyberforums-product-matrix.yml via scripts/generate-settings-json.py"
   brand_hub:
     nav_aria_label: "Product quick links"
+    header_home_title: "Back to Cyberforums Home"
     stage:
       beta: "Beta"
       incubating: "Incubating"

@@ -23,6 +23,14 @@ hide_legacy_category_banner:
   type: bool
   default: true
   description: 命中品牌矩阵板块时自动隐藏旧版 Category Banners，避免双顶栏叠加
+header_brand_logo_enabled:
+  type: bool
+  default: true
+  description: 在产品板块、子板块及对应话题内，左上角页眉直接展示该产品的品牌 Logo（附一键返回赛博论坛首页入口）
+polish_categories_page:
+  type: bool
+  default: true
+  description: 统一优化 /categories 首页产品矩阵卡片（细边框、400 字重、零厚重阴影）
 brand_hub_matrix_json:
   type: string
   textarea: true
