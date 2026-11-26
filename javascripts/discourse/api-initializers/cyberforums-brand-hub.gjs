@@ -22,8 +22,4 @@ export default apiInitializer("1.14.0", (api) => {
   if (settings.header_brand_logo_enabled !== false) {
     api.renderInOutlet("home-logo", BrandHomeLogo);
   }
-
-  if (settings.polish_categories_page !== false) {
-    document.body.classList.add("cf-categories-polished");
-  }
 });

@@ -29,8 +29,8 @@ header_brand_logo_enabled:
   description: 在产品板块、子板块及对应话题内，左上角页眉直接展示该产品的品牌 Logo（附一键返回赛博论坛首页入口）
 polish_categories_page:
   type: bool
-  default: true
-  description: 统一优化 /categories 首页产品矩阵卡片（细边框、400 字重、零厚重阴影）
+  default: false
+  description: 保留开关（默认关闭，不改动原有 /categories 分类布局与间距）
 brand_hub_matrix_json:
   type: string
   textarea: true
