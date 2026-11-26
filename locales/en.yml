@@ -1,0 +1,20 @@
+en:
+  theme_metadata:
+    description: "Restrained per-product brand header bar for Cyberforums (meta.cyberforums.com), driven declaratively by cyberforums-product-matrix.yml."
+    settings:
+      brand_hub_enabled: "Enable the product category brand header bar"
+      plugin_outlet: "Official Discourse plugin outlet where the brand header mounts"
+      show_on_subcategories: "Inherit and display parent product brand header on subcategories"
+      show_stage_badge: "Display a restrained status pill for beta and incubating categories"
+      hide_legacy_category_banner: "Hide legacy Category Banners on matched brand categories to avoid stacked banners"
+      brand_hub_matrix_json: "Declarative JSON generated from configs/cyberforums-product-matrix.yml via scripts/generate-settings-json.py"
+  brand_hub:
+    nav_aria_label: "Product quick links"
+    stage:
+      beta: "Beta"
+      incubating: "Incubating"
+    links:
+      official: "Website"
+      docs: "Docs"
+      voting: "Voting"
+      changelog: "Changelog"

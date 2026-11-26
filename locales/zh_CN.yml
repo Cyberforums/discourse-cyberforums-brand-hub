@@ -1,0 +1,20 @@
+zh_CN:
+  theme_metadata:
+    description: "赛博论坛（meta.cyberforums.com）产品板块品牌化顶栏主题组件，按产品矩阵单一真源渲染克制工业风顶栏与快捷入口。"
+    settings:
+      brand_hub_enabled: "启用产品板块品牌顶栏组件"
+      plugin_outlet: "品牌顶栏挂载的官方插件插槽"
+      show_on_subcategories: "在子板块中继承显示父产品的品牌顶栏"
+      show_stage_badge: "对测试中与孵化中板块显示阶段状态标签"
+      hide_legacy_category_banner: "在已配置的产品板块隐藏旧版 Category Banners，避免双顶栏冲突"
+      brand_hub_matrix_json: "由 configs/cyberforums-product-matrix.yml 自动生成的板块品牌矩阵 JSON"
+  brand_hub:
+    nav_aria_label: "产品快捷入口"
+    stage:
+      beta: "测试中"
+      incubating: "孵化中"
+    links:
+      official: "官网"
+      docs: "官方文档"
+      voting: "需求投票"
+      changelog: "更新日志"

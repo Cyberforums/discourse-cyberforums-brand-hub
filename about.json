@@ -1,0 +1,11 @@
+{
+  "name": "Cyberforums Brand Hub",
+  "component": true,
+  "about_url": "https://meta.cyberforums.com/c/cyberforums/14",
+  "license_url": "https://feicode.com/Cyberforums/discourse-cyberforums-brand-hub/src/branch/main/LICENSE",
+  "authors": "Cyberforums / WenPai Team",
+  "theme_version": "0.1.0",
+  "minimum_discourse_version": "3.4.0",
+  "assets": {},
+  "modifiers": {}
+}
