@@ -147,7 +147,9 @@ const unscoped = topSelectors.filter(
     !s.startsWith(".cf-brand-hub") &&
     !s.startsWith(".cf-header-brand") &&
     !s.startsWith("body.cf-brand-hub-active") &&
-    !s.startsWith("body.cf-categories-polished")
+    !s.startsWith("body.cf-categories-polished") &&
+    !s.startsWith("body.discourse-boards-board") &&
+    !s.startsWith("html:has(body.discourse-boards-board)")
 );
 check(
   "common.scss has zero unscoped global selectors",
