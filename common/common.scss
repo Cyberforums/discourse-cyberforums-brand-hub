@@ -447,19 +447,29 @@ html:has(body.discourse-boards-board) {
   overflow-y: auto;
 }
 
-body.discourse-boards-board {
-  --d-max-width: 1320px;
+html body.discourse-boards-board {
+  --d-max-width: 1110px;
 
   &.has-sidebar-page #main-outlet-wrapper {
+    max-width: 1320px;
+    width: 100%;
     grid-template-columns: var(--d-sidebar-width) minmax(0, 1fr);
     gap: 1.5rem;
-    padding-inline: 1rem;
-    margin-inline: auto;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    margin-left: auto;
+    margin-right: auto;
+    box-sizing: border-box;
   }
 
   &:not(.has-sidebar-page) #main-outlet-wrapper {
-    padding-inline: 1rem;
-    margin-inline: auto;
+    max-width: 1320px;
+    width: 100%;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    margin-left: auto;
+    margin-right: auto;
+    box-sizing: border-box;
   }
 
   #main-outlet {

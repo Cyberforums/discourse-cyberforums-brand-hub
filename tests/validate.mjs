@@ -149,6 +149,7 @@ const unscoped = topSelectors.filter(
     !s.startsWith("body.cf-brand-hub-active") &&
     !s.startsWith("body.cf-categories-polished") &&
     !s.startsWith("body.discourse-boards-board") &&
+    !s.startsWith("html body.discourse-boards-board") &&
     !s.startsWith("html:has(body.discourse-boards-board)")
 );
 check(
